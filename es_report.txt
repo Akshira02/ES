@@ -1,0 +1,17 @@
+Val Accuracy: 0.494000
+Macro-F1: 0.330656
+ElapsedSec: 18.0
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000      1012
+           1     0.4940    1.0000    0.6613       988
+
+    accuracy                         0.4940      2000
+   macro avg     0.2470    0.5000    0.3307      2000
+weighted avg     0.2440    0.4940    0.3267      2000
+
+Confusion matrix:
+[[   0 1012]
+ [   0  988]]
